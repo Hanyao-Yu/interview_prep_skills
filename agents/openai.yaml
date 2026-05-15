@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interview Prep"
+  short_description: "Prepare for interviews systematically"
+  default_prompt: "Use $interview-prep to prepare for an upcoming interview with a focused plan, mock questions, and a final review checklist."
